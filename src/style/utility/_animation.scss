@@ -1,0 +1,31 @@
+@charset "UTF-8";
+// ==========================================================================
+// Base – CSS animation
+// ==========================================================================
+@use "../imports/" as *;
+
+.js-inView {
+  opacity: 0;
+}
+.js-inViewAct {
+  animation: inViewActKey 0.4s;
+  animation-timing-function: cubic-bezier(0.785, 0.135, 0.15, 0.86);
+  animation-delay: 0s;
+
+  animation-fill-mode: forwards;
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+@keyframes inViewActKey {
+  0% {
+    transform: translateX(-100%);
+
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0px);
+
+    opacity: 1;
+  }
+}

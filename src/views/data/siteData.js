@@ -1,0 +1,18 @@
+module.exports = {
+  favicon: "favicon",
+  langType: "ja",
+  siteName: "My Awesome Site",
+  siteUrl: "https://example.com",
+  defaultTitle: "My Awesome Site - Welcome",
+  defaultDescription: "A modern website built with RSPACK, Pug, and SCSS",
+  keywords: ["RSPACK", "Pug", "SCSS", "Web Development", "Frontend"],
+  ogpImage: "https://example.com/assets/images/ogp.jpg",
+  ogpLocale: "ja_JP",
+  ogpType: "website",
+  ogpSiteName: "My Awesome Site",
+  ogpTitle: "My Awesome Site - Welcome",
+  ogpDescription: "A modern website built with RSPACK, Pug, and SCSS",
+  twitterCard: "summary_large_image",
+  twitterSite: "@example",
+  twitterCreator: "@example",
+};

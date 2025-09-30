@@ -1,0 +1,33 @@
+@charset "UTF-8";
+// ==========================================================================
+// Base – Global
+// ==========================================================================
+@use "../imports/" as *;
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+// html,
+// body {
+//   // height: 100%;
+// }
+
+body {
+  width: 100%;
+  // @include font-rem(16);
+
+  color: $color-typo-a;
+  background-color: $color-bg;
+
+  font-family: $default-font-family, sans-serif;
+  line-height: $default-line-height;
+}

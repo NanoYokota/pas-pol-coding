@@ -1,0 +1,15 @@
+extends ../layouts/_layout
+
+block config-block
+  - title = 'ABOUT'
+  - description = ''
+  - pagePath = '';
+
+block content
+  include ../includes/_header
+  h1 About Us
+  p This is the home page of our website.
+  p We are a small team dedicated to delivering great products.
+  img(src="/assets/images/sample_image_2.jpg.webp", alt="")
+
+  include ../includes/_footer

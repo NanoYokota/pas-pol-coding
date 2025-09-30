@@ -1,0 +1,56 @@
+block config-block
+  - title = '';
+  - description = '';
+  - pagePath = '';
+
+doctype html
+html(lang=langType || "ja")
+  head
+    meta(charset="utf-8")
+    meta(http-equiv="X-UA-Compatible", content="IE=edge")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title #{title || defaultTitle}
+
+    meta(name="description", content=description||defaultDescription)
+    if keywords && keywords.length
+      meta(name="keywords", content=keywords.join ? keywords.join(', ') : keywords)
+
+    // Favicon
+    if favicon
+      link(rel="icon" type="image/png" href="/assets/images/favicon/favicon-96x96.png" sizes="96x96")
+      link(rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg")
+      link(rel="shortcut icon" href="/assets/images/favicon/favicon.ico")
+      link(rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png")
+
+    // OGP
+    if siteUrl
+      meta(property="og:url", content=siteUrl)
+    if ogpImage
+      meta(property="og:image", content=ogpImage)
+    meta(property="og:type", content=ogpType || "website")
+    meta(property="og:title", content=ogpTitle || title || defaultTitle)
+    meta(property="og:site_name", content=ogpSiteName || siteName)
+    meta(property="og:description", content=ogpDescription || description || defaultDescription)
+    meta(property="og:locale", content=ogpLocale || "ja_JP")
+
+    // Twitter Card
+    meta(name="twitter:card", content=twitterCard || (ogpImage ? 'summary_large_image' : 'summary'))
+    meta(name="twitter:title", content=ogpTitle || title || defaultTitle)
+    meta(name="twitter:description", content=ogpDescription || description || defaultDescription)
+    if twitterSite
+      meta(name="twitter:site", content=twitterSite)
+    if twitterCreator
+      meta(name="twitter:creator", content=twitterCreator)
+
+    // Canonical URL
+    if siteUrl
+      link(rel="canonical" href=siteUrl+'/'+pagePath)
+
+    // Stylesheet
+    block stylesheet-block
+
+  body
+    .l_wrapper
+      block content
+      // JavaScript
+      block javascript-block

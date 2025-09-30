@@ -1,0 +1,23 @@
+// @charset "UTF-8";
+//  ==========================================================================
+//  content
+//  ==========================================================================
+@use "../imports/" as *;
+
+.l_wrap {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+}
+
+.l_contentWrap {
+  width: 100%;
+}
+
+.l_innerFull {
+  @include responsiveMax() {
+    padding-right: 0;
+    padding-left: 0;
+  }
+}

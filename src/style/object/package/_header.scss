@@ -1,0 +1,25 @@
+@charset "UTF-8";
+// ==========================================================================
+// Header
+// ==========================================================================
+@use "../../imports/" as *;
+
+.p_header {
+  display: flex;
+  align-items: center;
+
+  height: 80px;
+  padding: 0 20px;
+
+  text-align: center;
+
+  @include font-rem(12);
+  nav {
+    ul {
+      display: flex;
+      align-items: center;
+
+      gap: 0 40px;
+    }
+  }
+}

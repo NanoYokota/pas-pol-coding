@@ -1,0 +1,66 @@
+@charset "UTF-8";
+@use "./imports/" as *;
+
+// ==========================================================================
+// Layout
+// グリッド、コンテンツブロックのセンタリングなど、汎用的な配置のパターンが帰属するレイヤー。
+// ==========================================================================
+@use "layout/content";
+
+// ==========================================================================
+// Object
+// サイトの主要構成部品の見栄え、配置のパターンが帰属するレイヤー。
+// ==========================================================================
+// -----------------------------------------------------------------
+// Module 汎用オブジェクト
+// -----------------------------------------------------------------
+@use "./object/module/button" as m-button;
+@use "./object/module/image" as m-desktop-img;
+// @use './object/module/desktop-nav' as m-desktop-nav;
+// @use './object/module/desktop-title' as m-desktop-title;
+// @use './object/module/desktop-paragraph' as m-desktop-paragraph;
+// @use './object/module/desktop-list' as m-desktop-list;
+// @use './object/module/desktop-card' as m-desktop-card;
+// @use './object/module/desktop-table' as m-desktop-table;
+// @use './object/module/desktop-form' as m-desktop-form;
+// -----------------------------------------------------------------
+// Component 複合オブジェクト
+// -----------------------------------------------------------------
+@use "./object/component/button" as c-button;
+// @use './object/component/desktop-nav' as c-desktop-nav;
+// @use './object/component/desktop-paragraph' as c-desktop-paragraph;
+// @use './object/component/desktop-list' as c-desktop-list;
+// @use './object/component/desktop-card' as c-desktop-card;
+// @use './object/component/desktop-table' as c-desktop-table;
+// @use './object/component/desktop-form' as c-desktop-form;
+// @use './object/component/desktop-title' as c-desktop-title;
+// -----------------------------------------------------------------
+// Package ユニークオブジェクト / 統合オブジェクト
+// -----------------------------------------------------------------
+@use "./object/package/header";
+@use "./object/package/footer";
+
+// ==========================================================================
+// Page
+// 特定のページでのみ使用する部品の見栄え、配置のパターンが帰属するレイヤー。
+// ==========================================================================
+// @use "./page/desktop-top";
+
+.no-desktop {
+  display: none !important;
+}
+.no-display {
+  display: none !important;
+}
+
+@include responsiveMax() {
+  .no-mobile {
+    display: none !important;
+  }
+  .show-mobile {
+    display: block !important;
+  }
+  .show-mobileFlex {
+    display: flex !important;
+  }
+}

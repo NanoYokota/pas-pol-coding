@@ -1,0 +1,6 @@
+{
+  "watch": ["src/views/pages"],
+  "ext": "pug",
+  "exec": "npm run _dev",
+  "ignore": ["src/views/pages/**/_*.pug"]
+}
